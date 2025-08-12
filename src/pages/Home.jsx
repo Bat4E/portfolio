@@ -1,9 +1,10 @@
 export default function Home() {
   return (
-    <div className="h-screen flex items-center justify-center bg-gray-900">
-      <div className="bg-green-500 text-red-900 p-4 rounded">
-        Tailwind v4 colors are working!
-      </div>
+    <div className="debug flex h-screen flex-col items-center justify-center bg-gray-900">
+      <h1 className="debug text-white">My Name</h1>
+      <p className="debug rounded p-4 text-white">
+        One or two quick introduction sentences about myself.
+      </p>
     </div>
-  )
+  );
 }
